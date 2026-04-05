@@ -11,8 +11,12 @@ class MyApp extends StatelessWidget {
       child: MaterialApp(
         debugShowCheckedModeBanner: false,
         home: Scaffold(
-          appBar: AppBar(backgroundColor: Colors.cyanAccent,),
-      ),
+          appBar: AppBar(
+            backgroundColor: Colors.cyanAccent,
+            title: Text('Monica Git'),
+            centerTitle: true,
+          ),
+        ),
       ),
     );
   }
